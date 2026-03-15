@@ -2,6 +2,9 @@
 Flask Backend - Main Application
 PeartoFinance API Server with SQLAlchemy
 """
+import utils.http_session
+import utils.transport
+import utils.session
 import os
 # Limit OpenBLAS/NumPy threads to prevent resource exhaustion on shared hosting
 # MUST be set before importing numpy or any library that uses it (yfinance, pandas, etc.)
